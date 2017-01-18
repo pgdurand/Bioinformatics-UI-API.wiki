@@ -11,7 +11,7 @@ In other words, this library is the appropriate friend of the [Bioinformatics Co
 
 ##Use cases
 
-You can review some use cases of this library by looking at the [src/example](https://github.com/pgdurand/Bioinformatics-UI-API/tree/master/src/example) source codes. You will see how to setup a Cartographic Sequence Viewer, a Sequence Viewer, a Blast Viewer, etc.
+You can review some use cases of this library by looking at the [src/example](https://github.com/pgdurand/Bioinformatics-UI-API/tree/master/src/example) source codes. You will see how to setup a Cartographic Sequence Viewer, a Sequence Viewer, a Blast Viewer, etc. More on this in the [README.md](https://github.com/pgdurand/Bioinformatics-UI-API/blob/master/README.md) file of this project.
 
 ##Documentation
 
